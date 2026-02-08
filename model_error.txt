@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "D:\Zero-Shot Multilingual Code Translator\translator\model.py", line 12, in __init__
+    self.tokenizer = RobertaTokenizer.from_pretrained(model_name, extra_ids=0)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rajdeep\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py", line 1751, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rajdeep\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py", line 2003, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rajdeep\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\models\roberta\tokenization_roberta.py", line 157, in __init__
+    super().__init__(
+  File "C:\Users\Rajdeep\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_tokenizers.py", line 323, in __init__
+    super().__init__(**kwargs)
+  File "C:\Users\Rajdeep\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py", line 1039, in __init__
+    raise TypeError(
+TypeError: extra_special_tokens must be a list/tuple of str or AddedToken, or a dict mapping names to tokens

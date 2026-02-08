@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+transformers
+pydantic
+pytest
+httpx
+pydantic-settings
+sentencepiece
